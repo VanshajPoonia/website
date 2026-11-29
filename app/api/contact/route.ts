@@ -12,6 +12,22 @@ function clean(v: unknown, max: number) {
   return typeof v === "string" ? v.trim().slice(0, max) : "";
 }
 
+// Single-line fields end up in the email subject, so drop line breaks and control characters.
+function line(v: unknown, max: number) {
+  return clean(v, max).replace(/[\u0000-\u001f\u007f]+/g, " ");
+}
+
+// Plain domains are kept. Links with a scheme other than http or https are dropped.
+function link(v: unknown, max: number) {
+  const raw = line(v, max);
+  try {
+    const url = new URL(/^[a-z][a-z0-9+.-]*:/i.test(raw) ? raw : `https://${raw}`);
+    return /^https?:$/.test(url.protocol) ? raw : "";
+  } catch {
+    return "";
+  }
+}
+
 function esc(s: string) {
   return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 }
@@ -21,6 +37,9 @@ function limited(ip: string) {
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < 10 * 60_000);
   recent.push(now);
   hits.set(ip, recent);
+  if (hits.size > 2000) {
+    for (const [k, v] of hits) if (now - v[v.length - 1] >= 10 * 60_000) hits.delete(k);
+  }
   return recent.length > 5;
 }
 
@@ -42,18 +61,18 @@ export async function POST(req: Request) {
     return Response.json({ error: "Too many messages from this connection. Please wait a few minutes." }, { status: 429 });
   }
 
-  const name = clean(body.name, MAX.name);
-  const email = clean(body.email, MAX.email);
+  const name = line(body.name, MAX.name);
+  const email = line(body.email, MAX.email);
   const message = clean(body.message, MAX.message);
   if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 10) {
     return Response.json({ error: "Please add your name, a valid email and a short message." }, { status: 422 });
   }
   const fields = {
     Name: name,
-    Business: clean(body.business, MAX.business),
+    Business: line(body.business, MAX.business),
     Email: email,
-    Phone: clean(body.phone, MAX.phone),
-    Website: clean(body.website, MAX.website),
+    Phone: line(body.phone, MAX.phone),
+    Website: link(body.website, MAX.website),
     Needs: Array.isArray(body.needs) ? body.needs.map((n) => clean(n, 60)).filter(Boolean).join(", ") : "",
     Budget: clean(body.budget, MAX.budget),
   };
