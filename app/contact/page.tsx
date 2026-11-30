@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Contact: start a website or automation project",
-  description: `Tell us about your business and the work you would rather not do by hand. Call ${site.phone.display} or send the project form.`,
+  description: `Tell us about your business and the work you would rather not do by hand. Call ${site.phone.display} for a free demo, or send the project form.`,
   path: "/contact",
 });
 
@@ -17,7 +17,12 @@ export default function ContactPage() {
         title="Start a project."
         lede="A few lines about your business is plenty. We reply with questions, then a written, fixed-scope proposal."
         trail={[{ name: "Contact", path: "/contact" }]}
-      />
+      >
+        <p className="pagehead__demo">
+          Call us today for a <strong>free demo</strong> at <a href={site.phone.href}>{site.phone.display}</a>, or pick Free demo in
+          the form.
+        </p>
+      </PageHead>
       <section className="band">
         <div className="frame contact">
           <ContactForm email={site.email} phone={site.phone} />

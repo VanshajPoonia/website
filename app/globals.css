@@ -553,6 +553,8 @@ td.prices__num { font-size: 1.375rem; color: var(--ink); }
 .pagehead__idx { display: inline-flex; align-items: center; gap: 10px; color: var(--ink-2); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; }
 .pagehead__h1 { font-size: clamp(2.25rem, 1.5rem + 2.8vw, 3.75rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.04; max-width: 20ch; }
 .pagehead__lede { font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem); color: var(--ink-2); max-width: 56ch; line-height: 1.5; }
+.pagehead__demo { max-width: 56ch; }
+.pagehead__demo strong { font-weight: 600; }
 
 /* ---------- Generic page sections ---------- */
 .band { padding-block: clamp(56px, 7vw, 104px); border-bottom: 1px solid var(--rule); }
