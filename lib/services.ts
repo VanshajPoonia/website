@@ -182,9 +182,9 @@ export const services: Service[] = [
     title: "Care and training",
     tab: "Care & training",
     headline: "Someone to keep it running, and the know-how to run it yourself.",
-    keywords: ["Hosting and updates", "Monthly changes", "AI coding training"],
+    keywords: ["Hosting and updates", "Monthly changes", "AI setup and training"],
     summary:
-      "Hosting, updates and changes on a monthly plan, plus hands-on training for your team on the admin, the docs and working with AI coding tools.",
+      "Hosting, updates and changes on a monthly plan, plus AI tools set up for your business and hands-on training for your team.",
     intro: [
       "A website or platform needs looking after: updates, backups, small changes, the occasional fix. A care plan means you have someone to call who already knows the system.",
       "We also teach. Every build ends with a walkthrough of the admin, and we offer training on keeping the system up yourself, including how to work safely with AI coding tools like Claude and Codex.",
@@ -194,6 +194,10 @@ export const services: Service[] = [
       { title: "Updates and changes", body: "Content changes, new pages and small features, handled on your plan." },
       { title: "Security upkeep", body: "Dependency updates and security patches applied and tested." },
       { title: "Admin training", body: "A walkthrough of your dashboard: products, prices, orders, content, users." },
+      {
+        title: "AI setup and training",
+        body: "We set up AI tools for your business and train you and your team to use them. Training goes at your pace, whatever your background or age.",
+      },
       { title: "AI development training", body: "Giving an AI agent the right context, source control, reviewing AI changes before they go live, and testing and deploying safely." },
       { title: "Handover docs", body: "Written documentation for the system, kept up to date as it changes." },
     ],
@@ -212,13 +216,17 @@ export const services: Service[] = [
         a: "No. You own the code and can host it anywhere. A care plan is there if you want someone to look after it.",
       },
       {
+        q: "Can you set up AI for my business and teach me to use it?",
+        a: "Yes. We set up AI tools that fit your business, then teach you and your team to use them. You don't need a tech background. We explain each step in plain words and go at the pace that suits you.",
+      },
+      {
         q: "What does AI development training cover?",
         a: "How to give an AI coding agent the right project context, how to use source control safely, how to review AI-made changes, and how to test and deploy them.",
       },
     ],
     metaTitle: "Website care plans, hosting and AI development training",
     metaDescription:
-      "Monthly website care plans with hosting, updates and changes from $99 a month, plus admin and AI development training for your team from $299 a session.",
+      "Website care plans from $99 a month, AI setup and training for business owners and their teams, and AI development training from $299 a session.",
   },
 ];
 
