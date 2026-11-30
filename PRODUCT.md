@@ -42,7 +42,7 @@ Every build is documented and AI-ready, so the client owns and controls it: orga
 - Pricing: set on 2026-11-11 under the owner's delegation ("introduce plans and pricing as you see fit"), anchored on the old site's prices and the $3,800 Viro proposal. Source of truth is `lib/pricing.ts`. Builds from $599 / $1,499 / $2,499 / $3,800; automation from $399 / $1,499; care plans $99 / $249 / $599 a month with 1 / 4 / 10 hours; AI training $299 a session; 10% off a build with a 12-month care plan; care plans monthly, cancel any time.
 - Free demo (the user, 2026-11-30): every KreativVantage video asks for one. The site offers it on the home cover, the closing panel on most pages, the contact page and as a Free demo choice in the form. Say only "free demo".
 - AI setup and training for owners (the user, 2026-11-30): we set up AI tools for a business and train the owner and team at their pace, whatever their background or age. Listed in the Care and training chapter.
-- Undecided, never invent: street address, project timelines, what the free demo covers, how long it takes or what it costs, and the price of AI setup and training (shown as [placeholder] on the pricing page until set).
+- Undecided, never invent: street address, project timelines, what the free demo covers, how long it takes or what it costs, and the price of AI setup and training (left off the pricing page until it is set).
 
 ## Brand Commitments
 
