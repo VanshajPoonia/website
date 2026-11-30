@@ -62,7 +62,7 @@ export const services: Service[] = [
     faq: [
       {
         q: "Which tools can you connect?",
-        a: "Anything with an API or a reliable export: CRMs like HubSpot, point of sale like Toast, email, calendars, spreadsheets, Canva, Supabase and more. If a tool has no API, we tell you up front.",
+        a: "Anything with an API or a reliable export: CRMs like HubSpot, point of sale like Toast, email, calendars, spreadsheets, Canva, Supabase and more. If a tool has no API, we tell you up front. Then we build a custom one and finish the automation anyway.",
       },
       {
         q: "Is AI going to send things to my customers without me?",

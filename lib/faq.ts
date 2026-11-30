@@ -55,6 +55,6 @@ export const faq = [
   },
   {
     q: "Can you work with the tools we already use?",
-    a: "Usually. We have connected HubSpot, Toast, Reevo, Authorize.Net, Microsoft Bookings, Cal.com, Zapier, Supabase and Canva. If something has no way to connect, we say so before you pay for anything.",
+    a: "Usually. We have connected HubSpot, Toast, Reevo, Authorize.Net, Microsoft Bookings, Cal.com, Zapier, Supabase and Canva. If something has no way to connect, we say so before you pay for anything. Then we build a custom connection and finish the automation anyway.",
   },
 ];
