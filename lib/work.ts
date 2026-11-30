@@ -38,18 +38,18 @@ export const work: WorkItem[] = [
     services: [1, 3, 4],
     featured: true,
     summary:
-      "One online store for cabinets, flooring and surfaces, with dealer accounts, tiered pricing, online payments and every customer synced to the CRM.",
+      "One online store for cabinets, flooring and surfaces, with dealer accounts, tiered pricing, online payments and a sync that sends every new customer to the CRM.",
     problem:
       "VIRO sold through an off-the-shelf storefront and a separate flooring site. Dealers needed their own prices, staff needed one place to run orders, and leads needed to reach the CRM without re-typing.",
     built: [
-      "Catalog of 46 cabinet door styles and more than 13,000 cabinet products, migrated from the old store",
-      "815 floors in 86 collections, sold by the carton",
+      "Catalog of 97 cabinet door styles from six makers, plus 1,292 bathroom vanities kept from the old store",
+      "822 floors in 86 collections, sold by the carton",
       "Dealer sign-up, staff approval and pricing tiers with per-dealer overrides",
-      "Cart and checkout with card and bank payments through Authorize.Net",
+      "Cart and checkout with card payments through Authorize.Net",
       "Admin for products, prices, orders, dealers and quote requests",
       "Door and floor sample ordering and free 3D design requests",
     ],
-    connected: ["Authorize.Net payments", "Reevo CRM contact sync", "Microsoft Bookings appointments"],
+    connected: ["Authorize.Net payments", "Reevo CRM contact sync (built)", "Microsoft Bookings appointments"],
     stack: ["Next.js", "Postgres", "Drizzle", "Vercel"],
     image: {
       desktop: "/work/viro-desktop.webp",

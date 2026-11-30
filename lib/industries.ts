@@ -80,7 +80,7 @@ export const industries: Industry[] = [
     headline: "Sell online to retail customers and dealers alike.",
     lede: "Online stores with real catalogs, dealer accounts and tiered pricing, plus sites for shops whose customers want to see the work first.",
     intro: [
-      "VIRO Design & Finishes in St. Louis sells cabinets and flooring to homeowners and to dealers. We built one store for both: more than 13,000 cabinet products and 815 floors, dealer sign-up and approval, pricing tiers, and card and bank payments.",
+      "VIRO Design & Finishes in St. Louis sells cabinets and flooring to homeowners and to dealers. We built one store for both: 97 cabinet door styles, 822 floors, dealer sign-up and approval, pricing tiers, and card payments.",
       "Not every shop needs a full store. Oddball Ink in Arnold needed a site that shows its real jobs, explains art specs and takes file uploads, so orders start with the right files.",
     ],
     focus: [
