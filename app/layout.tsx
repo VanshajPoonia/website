@@ -41,7 +41,7 @@ THESIS: KreativVantage as a small business's operating manual, set plainly. Serv
 OWN-WORLD: a light cool grey page with darker desk bands and two hairlines down the container edges; Archivo at normal width for everything, Fragment Mono caps for labels; chapter colours (blue, green, lime, plum) only as small square markers; lime as the one accent for time saved; ink actions; 1px rules and flat bordered panels; solid lines automated, dashed lines by hand.
 REFERENCES (2026-11-12): covingtonplacepartners.com, vanshajpoonia.com, explee.com, for the simplicity of their elements.
 STORY: watch AI sort the requests; scan the four services; see where the hours go; check real client work and prices; start a project.
-FIRST VIEWPORT: left, H1, offer, the hours-back line, Start a project (ink) and phone. Right, the 3D sorting line: requests pass the AI gate as tagged records and a robot arm files them into CRM, Calendar and Replies trays.
+FIRST VIEWPORT: left, H1, offer, the hours-back line, Start a project (ink), phone and the free demo line. Right, the 3D sorting line: requests pass the AI gate as tagged records and a robot arm files them into CRM, Calendar and Replies trays.
 -->`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -146,6 +146,15 @@ export function Faq({ items, id }: { items: { q: string; a: string }[]; id?: str
   );
 }
 
+/** The free demo offer. Never say what the demo covers, how long it takes or what it costs. */
+export function DemoLine({ className }: { className?: string }) {
+  return (
+    <p className={className}>
+      Call us today for a <strong>free demo</strong>, or <Link href="/contact?demo">request one online</Link>.
+    </p>
+  );
+}
+
 export function CtaPanel({
   title = "Tell us what eats your week.",
   body = "Tell us which jobs you would rather not do by hand. You get questions back, then a fixed-scope proposal.",
@@ -169,6 +178,7 @@ export function CtaPanel({
               <Icon name="phone" size={18} /> {site.phone.display}
             </a>
           </div>
+          <DemoLine className="cta__demo" />
         </div>
       </div>
     </section>
