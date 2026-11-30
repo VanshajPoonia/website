@@ -647,7 +647,8 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 }
 .pick span::before { content: ""; width: 14px; height: 14px; border: 1px solid var(--ink); border-radius: 2px; flex-shrink: 0; background: var(--paper); }
 .pick input:checked + span { background: color-mix(in oklab, var(--ink) 5%, #fff); }
-.pick input:checked + span::before { background: var(--tab); border-color: var(--ink); box-shadow: inset 0 0 0 2px #fff; }
+.pick input:checked + span::before { background: var(--tab, var(--ink)); border-color: var(--ink); box-shadow: inset 0 0 0 2px #fff; }
+.pick:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .pick input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
 .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
 .form__foot { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }

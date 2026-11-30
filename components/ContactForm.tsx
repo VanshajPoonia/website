@@ -1,16 +1,18 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Icon from "./Icon";
 
 type Status = { kind: "idle" } | { kind: "sending" } | { kind: "ok" } | { kind: "err"; message: string };
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
 
-const NEEDS = [
+const DEMO = "Free demo";
+const NEEDS: { value: string; color?: string }[] = [
   { value: "Website", color: "blue" },
   { value: "Online store or portal", color: "green" },
   { value: "Automation and AI", color: "yellow" },
   { value: "Care and training", color: "purple" },
+  { value: DEMO },
 ];
 const BUDGETS = ["Not sure yet", "Under $1,000", "$1,000 to $3,000", "$3,000 to $10,000", "$10,000 or more"];
 
@@ -18,6 +20,12 @@ export default function ContactForm({ email, phone }: { email: string; phone: { 
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const [errors, setErrors] = useState<Errors>({});
   const [startedAt] = useState(() => Date.now());
+  const demoBox = useRef<HTMLInputElement>(null);
+
+  // Links to /contact?demo arrive with the Free demo box ticked.
+  useEffect(() => {
+    if (demoBox.current && new URLSearchParams(window.location.search).has("demo")) demoBox.current.checked = true;
+  }, []);
 
   const validate = (data: FormData): Errors => {
     const e: Errors = {};
@@ -113,7 +121,7 @@ export default function ContactForm({ email, phone }: { email: string; phone: { 
         <div className="picks">
           {NEEDS.map((n) => (
             <label key={n.value} className="pick" data-color={n.color}>
-              <input type="checkbox" name="needs" value={n.value} />
+              <input type="checkbox" name="needs" value={n.value} ref={n.value === DEMO ? demoBox : undefined} />
               <span>{n.value}</span>
             </label>
           ))}
