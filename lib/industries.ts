@@ -112,6 +112,14 @@ export const industries: Industry[] = [
         a: "Yes. On the VIRO store, dealers sign up, staff approve them, and their prices follow them while they are signed in. Everyone else sees the regular prices.",
       },
       {
+        q: "Do you build ordering portals for flooring showrooms with contractor pricing?",
+        a: "Yes. The VIRO store in St. Louis sells 822 floors in 86 collections by the carton, plus cabinets. Contractors, remodelers and builders apply for a dealer account. Once staff approve them, they see their tier's prices everywhere they are signed in.",
+      },
+      {
+        q: "Should we use Shopify or another off-the-shelf store instead?",
+        a: "If your prices and steps fit how the platform works, an off-the-shelf store is quicker to start. You pay a monthly fee and work inside its settings. A custom store pays off when dealers need their own tiers and overrides, staff approve each account, or orders and leads have to land in your CRM. That is why VIRO is moving off its off-the-shelf storefront. You own the custom code once the project is paid.",
+      },
+      {
         q: "Can you move my products from my current store?",
         a: "Yes. For VIRO we migrated more than 13,000 cabinet products from the old store. We check the new catalog against the old one before launch.",
       },
