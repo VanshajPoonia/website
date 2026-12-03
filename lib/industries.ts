@@ -276,6 +276,10 @@ export const industries: Industry[] = [
         a: "Yes. Staff handle check-in, inquiries, bookings and messages in the admin, and we train them on it at launch.",
       },
       {
+        q: "Should we use club software like Wild Apricot or ClubExpress instead?",
+        a: "If its screens fit how your club runs, ready-made club software is quicker to start. You pay a monthly fee and work the way it works. A custom portal pays off when you want bookings, events, messages, a member directory and front-desk check-in in one admin built around your club. That is what Adventure Unknown has. You own the code once the project is paid.",
+      },
+      {
         q: "What does a member portal cost?",
         a: `Portals and custom platforms start at ${portal.from}. You get a fixed-scope proposal with the price before work starts.`,
       },
