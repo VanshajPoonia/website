@@ -1,5 +1,7 @@
-import { startingAt } from "./pricing";
+import { builds, startingAt } from "./pricing";
 import type { ChapterColor } from "./site";
+
+const portal = builds[3];
 
 export type Service = {
   slug: string;
@@ -158,6 +160,18 @@ export const services: Service[] = [
     fromPrice: 2499,
     hoursBack: 6,
     faq: [
+      {
+        q: "Who should we hire to build a custom customer portal?",
+        a: `A studio that builds the portal around how you already work and hands you the code once it is paid. That is what we do. Portals and custom platforms start at ${portal.from}, with a fixed-scope proposal before work starts.`,
+      },
+      {
+        q: "Can a portal give customers, dealers and staff different access levels?",
+        a: "Yes. Each kind of user signs in to their own view and sees only their part. On VIRO's store, dealers sign up, staff approve them, and each dealer sees their own prices while staff run orders in the admin. Adventure Unknown members book and message each other while staff handle check-in.",
+      },
+      {
+        q: "How do we plan a business platform with customer and admin portals?",
+        a: "Start by listing who signs in and what each of them needs to do, then what your staff need to see and change. We do this with you on a first call and turn it into a fixed-scope proposal that says what we build, what it costs and what it connects to.",
+      },
       {
         q: "Which payment processors do you work with?",
         a: "Stripe and Authorize.Net are the most common, and we can work with the processor you already have. Card data is handled by the processor, never stored on your site.",
