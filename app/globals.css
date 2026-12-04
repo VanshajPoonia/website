@@ -507,6 +507,8 @@ td.prices__num { font-size: 1.375rem; color: var(--ink); }
   cursor: pointer; list-style: none; font-family: var(--display); font-weight: 500; font-size: 1.0625rem;
 }
 .faq__item summary::-webkit-details-marker { display: none; }
+/* Questions are headings for search, styled like the summary text */
+.faq__q { font: inherit; letter-spacing: inherit; text-wrap: wrap; }
 .faq__icon { flex-shrink: 0; transition: transform 0.4s var(--ease); }
 .faq__item[open] .faq__icon { transform: rotate(45deg); }
 .faq__item p { padding: 0 40px 22px 2px; color: var(--ink-2); max-width: 68ch; }
