@@ -22,6 +22,9 @@ export default function ContactPage() {
           Call us today for a <strong>free demo</strong> at <a href={site.phone.href}>{site.phone.display}</a>, or pick Free demo in
           the form.
         </p>
+        <p className="pagehead__demo">
+          Prefer to type? <a href={site.estimate}>Get an estimate online</a>.
+        </p>
       </PageHead>
       <section className="band">
         <div className="frame contact">
