@@ -21,12 +21,17 @@ export const metadata = pageMetadata({
 });
 
 // Only what is live today.
-const ecosystem: { title: string; body: string; href?: string }[] = [
+const ecosystem: { title: string; body: string; href?: string; link?: string }[] = [
   { title: "Client portal", body: "Progress, messages, approvals and requests in one sign in." },
   { title: "Live build view", body: "Watch your site come together, step by step." },
   { title: "Video calls", body: "Meet in your browser without installing anything." },
   { title: "Files", body: "Send logos, photos and documents once." },
-  { title: "Online estimate", body: "A price range from our published plans.", href: site.estimate },
+  {
+    title: "Start online",
+    body: "A few questions, then a price range from our published plans.",
+    href: site.estimate,
+    link: "Start online",
+  },
   { title: "Sign online", body: "Read and sign your contract in the portal." },
   { title: "Reseller program", body: "Sell our websites under your own brand.", href: "/resellers" },
 ];
@@ -163,7 +168,7 @@ export default function Home() {
           <div className="sechead">
             <p className="sechead__idx mono">04 / Ecosystem</p>
             <h2 id="eco-h">One place for the whole project.</h2>
-            <p>After you say yes, everything happens in your client portal.</p>
+            <p>From your first estimate to launch day, it all happens in your client portal.</p>
           </div>
           <ul className="eco__list">
             {ecosystem.map((e) => (
@@ -172,7 +177,9 @@ export default function Home() {
                 <p>{e.body}</p>
                 {e.href ? (
                   <Link href={e.href} className="textlink">
-                    Open<span className="sr-only"> the {e.title.toLowerCase()}</span> <Icon name="arrow" size={16} />
+                    {e.link ?? "Open"}
+                    {e.link ? null : <span className="sr-only"> the {e.title.toLowerCase()}</span>}{" "}
+                    <Icon name="arrow" size={16} />
                   </Link>
                 ) : null}
               </li>
