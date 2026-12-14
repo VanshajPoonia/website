@@ -412,6 +412,18 @@ html.menu-open { overflow: hidden; }
 .record__tools { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .record__tools li { border: 1px solid var(--rule-2); border-radius: 2px; padding: 1px 8px; font-size: 0.75rem; }
 
+/* ---------- Ecosystem ---------- */
+.eco { padding-block: var(--space-section); border-top: 1px solid var(--rule); }
+.eco__list { border-top: 1px solid var(--ink); }
+.eco__row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) 110px; align-items: baseline; gap: 6px 28px; padding: 22px 4px; border-bottom: 1px solid var(--rule-2); }
+.eco__title { font-size: clamp(1.125rem, 1rem + 0.4vw, 1.375rem); letter-spacing: -0.02em; }
+.eco__row p { color: var(--ink-2); }
+.eco__row .textlink { justify-self: end; }
+@media (max-width: 760px) {
+  .eco__row { grid-template-columns: 1fr; padding: 18px 2px; }
+  .eco__row .textlink { justify-self: start; margin-top: 6px; }
+}
+
 /* ---------- Ownership ---------- */
 .own { padding-block: var(--space-section); background: var(--desk); }
 .own__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px clamp(32px, 6vw, 96px); align-items: start; }

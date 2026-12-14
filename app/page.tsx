@@ -20,6 +20,14 @@ export const metadata = pageMetadata({
   absoluteTitle: true,
 });
 
+// Only what is live today. Files, the online estimate and online signing join when they ship.
+const ecosystem: { title: string; body: string; href?: string }[] = [
+  { title: "Client portal", body: "Progress, messages, approvals and requests in one sign in." },
+  { title: "Live build view", body: "Watch your site come together, step by step." },
+  { title: "Video calls", body: "Meet in your browser without installing anything." },
+  { title: "Reseller program", body: "Sell our websites under your own brand.", href: "/resellers" },
+];
+
 export default function Home() {
   const featured = work.filter((w) => w.featured);
   const more = namedWork.filter((w) => !w.featured);
@@ -146,10 +154,33 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="eco" aria-labelledby="eco-h">
+        <div className="frame">
+          <div className="sechead">
+            <p className="sechead__idx mono">04 / Ecosystem</p>
+            <h2 id="eco-h">One place for the whole project.</h2>
+            <p>After you say yes, everything happens in your client portal.</p>
+          </div>
+          <ul className="eco__list">
+            {ecosystem.map((e) => (
+              <li key={e.title} className="eco__row">
+                <h3 className="eco__title">{e.title}</h3>
+                <p>{e.body}</p>
+                {e.href ? (
+                  <Link href={e.href} className="textlink">
+                    Open<span className="sr-only"> the {e.title.toLowerCase()}</span> <Icon name="arrow" size={16} />
+                  </Link>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="own" aria-labelledby="own-h">
         <div className="frame own__grid">
           <div className="sechead sechead--stack">
-            <p className="sechead__idx mono">04 / Ownership</p>
+            <p className="sechead__idx mono">05 / Ownership</p>
             <h2 id="own-h">You own it. All of it.</h2>
             <p>Once it is paid, it is yours. Stay with us, hire someone else, or hand it to an AI coding agent.</p>
             <ul className="own__list">
@@ -171,7 +202,7 @@ export default function Home() {
       <section className="process" aria-labelledby="process-h">
         <div className="frame">
           <div className="sechead">
-            <p className="sechead__idx mono">05 / Process</p>
+            <p className="sechead__idx mono">06 / Process</p>
             <h2 id="process-h">How a project runs.</h2>
             <p>Five steps, every time.</p>
           </div>
@@ -190,7 +221,7 @@ export default function Home() {
       <section className="pricesec" aria-labelledby="prices-h">
         <div className="frame">
           <div className="sechead">
-            <p className="sechead__idx mono">06 / Pricing</p>
+            <p className="sechead__idx mono">07 / Pricing</p>
             <h2 id="prices-h">Prices start here.</h2>
             <p>A fixed-scope proposal comes first. These are starting prices.</p>
           </div>
@@ -204,7 +235,7 @@ export default function Home() {
       <section className="faqsec" aria-labelledby="faq-h">
         <div className="frame faqsec__grid">
           <div className="sechead sechead--stack">
-            <p className="sechead__idx mono">07 / Questions</p>
+            <p className="sechead__idx mono">08 / Questions</p>
             <h2 id="faq-h">Questions owners ask.</h2>
             <p>
               Something else? Call <a href={site.phone.href}>{site.phone.display}</a>.

@@ -186,7 +186,7 @@ Flat. Panels have a 1px border and no shadow. Screenshots have a 1px border and 
 - Mono caps with a trailing arrow ("ALL WORK →"). Underline on hover.
 
 ### Section labels
-- "01 / Services" in mono caps, muted, above the heading. Home sections are numbered 01 to 07.
+- "01 / Services" in mono caps, muted, above the heading. Home sections are numbered 01 to 08.
 
 ### Services list
 - One row per chapter: marker and number, title with its one-line headline, keywords, hours back and starting price, arrow. Hairline rows under a 1px ink rule. Area and industry indexes use the same rows without the price column.
