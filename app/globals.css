@@ -172,7 +172,7 @@ html { scrollbar-color: var(--rule-2) transparent; scrollbar-width: thin; }
   .menu-btn { display: inline-flex; }
 }
 @media (max-width: 420px) {
-  .header__actions .btn { display: none; }
+  .header__actions > .btn { display: none; }
   .brand__name { font-size: 1.0625rem; }
 }
 
