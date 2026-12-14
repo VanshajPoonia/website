@@ -566,6 +566,7 @@ td.prices__num { font-size: 1.375rem; color: var(--ink); }
 @media (max-width: 900px) { .cols { grid-template-columns: 1fr; } }
 .cols__h { font-size: clamp(1.625rem, 1.25rem + 1.2vw, 2.375rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.08; }
 .cols__h + p { margin-top: 14px; color: var(--ink-2); }
+.cols > .sechead { margin-bottom: 0; }
 .body-copy { display: grid; gap: 18px; max-width: 68ch; }
 .body-copy p { color: var(--ink-2); }
 .body-copy p:first-child { color: var(--ink); font-size: 1.1875rem; line-height: 1.55; }

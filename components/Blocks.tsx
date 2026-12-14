@@ -155,12 +155,15 @@ export function DemoLine({ className }: { className?: string }) {
   );
 }
 
+/** An action replaces Start a project and the demo line. */
 export function CtaPanel({
   title = "Tell us what eats your week.",
   body = "Tell us which jobs you would rather not do by hand. You get questions back, then a fixed-scope proposal.",
+  action,
 }: {
   title?: string;
   body?: string;
+  action?: { href: string; label: string };
 }) {
   return (
     <section className="cta" aria-labelledby="cta-h">
@@ -171,14 +174,20 @@ export function CtaPanel({
         <div className="cta__side">
           <p>{body}</p>
           <div className="cta__actions">
-            <Link href="/contact" className="btn btn--ink">
-              Start a project <Icon name="arrow" size={18} />
-            </Link>
+            {action ? (
+              <a href={action.href} className="btn btn--ink">
+                {action.label} <Icon name="arrow" size={18} />
+              </a>
+            ) : (
+              <Link href="/contact" className="btn btn--ink">
+                Start a project <Icon name="arrow" size={18} />
+              </Link>
+            )}
             <a href={site.phone.href} className="btn btn--line">
               <Icon name="phone" size={18} /> {site.phone.display}
             </a>
           </div>
-          <DemoLine className="cta__demo" />
+          {action ? null : <DemoLine className="cta__demo" />}
         </div>
       </div>
     </section>

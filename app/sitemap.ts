@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/areas", 0.8),
     ...areas.map((a) => page(`/areas/${a.slug}`, 0.8)),
     page("/pricing", 0.8),
+    page("/resellers", 0.6),
     page("/about", 0.6),
     page("/contact", 0.7),
     page("/privacy", 0.2, "yearly"),

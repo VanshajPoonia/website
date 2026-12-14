@@ -36,6 +36,7 @@ export function GET() {
     "## Company",
     `- [About](${absoluteUrl("/about")})`,
     `- [Contact](${absoluteUrl("/contact")})`,
+    `- [Reseller program](${absoluteUrl("/resellers")}): sell our websites under your own brand`,
     `- [Privacy policy](${absoluteUrl("/privacy")})`,
     `- [Terms of service](${absoluteUrl("/terms")})`,
     "",
