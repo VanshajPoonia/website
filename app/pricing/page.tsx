@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { AutomationPrices, BuildPrices, CarePrices, CtaPanel, Faq } from "@/components/Blocks";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
@@ -128,14 +129,19 @@ export default function PricingPage() {
           <h2 className="cols__h" id="terms-h">
             How pricing works
           </h2>
-          <ul className="ticklist">
-            {pricingNotes.map((n) => (
-              <li key={n}>
-                <Icon name="check" size={18} />
-                {n}
-              </li>
-            ))}
-          </ul>
+          <div>
+            <ul className="ticklist">
+              {pricingNotes.map((n) => (
+                <li key={n}>
+                  <Icon name="check" size={18} />
+                  {n}
+                </li>
+              ))}
+            </ul>
+            <p style={{ marginTop: 28 }}>
+              Sell our websites under your own brand? <Link href="/resellers">See the reseller program.</Link>
+            </p>
+          </div>
         </div>
       </section>
 
