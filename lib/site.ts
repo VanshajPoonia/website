@@ -21,6 +21,8 @@ export const site = {
   googleMaps: "https://maps.google.com/?cid=1054968527674761563",
   // The online estimate in the client portal: a price range from our published plans.
   estimate: "https://portal.kreativvantage.com/start",
+  // The reseller application in the portal.
+  apply: "https://portal.kreativvantage.com/register",
   // The manual's revision stamp. Bumped by hand when the content changes.
   revision: "2026.11",
   updated: "2026-11-11",

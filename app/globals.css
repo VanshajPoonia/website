@@ -569,6 +569,7 @@ td.prices__num { font-size: 1.375rem; color: var(--ink); }
 .pagehead__lede { font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem); color: var(--ink-2); max-width: 56ch; line-height: 1.5; }
 .pagehead__demo { max-width: 56ch; }
 .pagehead__demo strong { font-weight: 600; }
+.pagehead__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
 /* ---------- Generic page sections ---------- */
 .band { padding-block: clamp(56px, 7vw, 104px); border-bottom: 1px solid var(--rule); }

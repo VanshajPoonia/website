@@ -1,7 +1,9 @@
 import { CtaPanel, Faq } from "@/components/Blocks";
+import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import PageHead from "@/components/PageHead";
 import { faqLd, pageMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Reseller program: sell websites under your own brand",
@@ -9,8 +11,6 @@ export const metadata = pageMetadata({
     "Sell websites under your own brand. KreativVantage builds the sites. You sell them, keep the client and send the invoice. Your clients see your name and logo.",
   path: "/resellers",
 });
-
-const APPLY_URL = "https://portal.kreativvantage.com/register";
 
 const steps = [
   { title: "Apply", body: "A short form about your business. We read every application." },
@@ -44,7 +44,13 @@ export default function ResellersPage() {
         title="Sell websites under your own brand."
         lede="We build the sites. You sell them, keep the client and send the invoice."
         trail={[{ name: "Resellers", path: "/resellers" }]}
-      />
+      >
+        <div className="pagehead__actions">
+          <a href={site.apply} className="btn btn--ink">
+            Apply to resell <Icon name="arrow" size={18} />
+          </a>
+        </div>
+      </PageHead>
 
       <section className="band" aria-labelledby="how-h">
         <div className="frame">
@@ -92,7 +98,7 @@ export default function ResellersPage() {
       <CtaPanel
         title="Sell your first site under your own brand."
         body="Apply with a short form about your business, or call us first."
-        action={{ href: APPLY_URL, label: "Apply to resell" }}
+        action={{ href: site.apply, label: "Apply to resell" }}
       />
       <JsonLd data={faqLd(resellerFaq)} />
     </>
