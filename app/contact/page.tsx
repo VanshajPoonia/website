@@ -1,3 +1,4 @@
+import { StartOnline } from "@/components/Blocks";
 import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
 import PageHead from "@/components/PageHead";
@@ -22,9 +23,7 @@ export default function ContactPage() {
           Call us today for a <strong>free demo</strong> at <a href={site.phone.href}>{site.phone.display}</a>, or pick Free demo in
           the form.
         </p>
-        <p className="pagehead__demo">
-          Prefer to type? <a href={site.estimate}>Get an estimate online</a>.
-        </p>
+        <StartOnline className="pagehead__demo" />
       </PageHead>
       <section className="band">
         <div className="frame contact">

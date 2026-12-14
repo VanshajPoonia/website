@@ -155,6 +155,15 @@ export function DemoLine({ className }: { className?: string }) {
   );
 }
 
+/** The online estimate, offered beside Start a project. */
+export function StartOnline({ className }: { className?: string }) {
+  return (
+    <p className={className}>
+      Prefer to type? <a href={site.estimate}>Start online</a> and see a price range from our plans.
+    </p>
+  );
+}
+
 /** An action replaces Start a project and the demo line. */
 export function CtaPanel({
   title = "Tell us what eats your week.",
@@ -187,7 +196,12 @@ export function CtaPanel({
               <Icon name="phone" size={18} /> {site.phone.display}
             </a>
           </div>
-          {action ? null : <DemoLine className="cta__demo" />}
+          {action ? null : (
+            <>
+              <DemoLine className="cta__demo" />
+              <StartOnline className="cta__demo" />
+            </>
+          )}
         </div>
       </div>
     </section>

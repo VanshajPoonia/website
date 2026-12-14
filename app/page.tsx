@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CtaPanel, DemoLine, Faq, HandoverDoc, PriceList } from "@/components/Blocks";
+import { CtaPanel, DemoLine, Faq, HandoverDoc, PriceList, StartOnline } from "@/components/Blocks";
 import Est, { TimeBack } from "@/components/Est";
 import Hero3D from "@/components/Hero3D";
 import HoursFlow from "@/components/HoursFlow";
@@ -61,6 +61,7 @@ export default function Home() {
               </a>
             </div>
             <DemoLine className="cover__demo" />
+            <StartOnline className="cover__demo" />
           </div>
           <div className="cover__stage">
             <Hero3D />

@@ -35,7 +35,7 @@ export default function Header() {
             Start a project
           </Link>
           <MobileMenu
-            links={[...nav, { href: "/contact", label: "Contact" }]}
+            links={[...nav, { href: site.estimate, label: "Start online" }, { href: "/contact", label: "Contact" }]}
             chapters={services.map((s) => ({ href: `/services/${s.slug}`, label: s.title, n: s.chapter, color: s.color }))}
             phone={site.phone}
           />
