@@ -20,11 +20,14 @@ export const metadata = pageMetadata({
   absoluteTitle: true,
 });
 
-// Only what is live today. Files, the online estimate and online signing join when they ship.
+// Only what is live today.
 const ecosystem: { title: string; body: string; href?: string }[] = [
   { title: "Client portal", body: "Progress, messages, approvals and requests in one sign in." },
   { title: "Live build view", body: "Watch your site come together, step by step." },
   { title: "Video calls", body: "Meet in your browser without installing anything." },
+  { title: "Files", body: "Send logos, photos and documents once." },
+  { title: "Online estimate", body: "A price range from our published plans.", href: site.estimate },
+  { title: "Sign online", body: "Read and sign your contract in the portal." },
   { title: "Reseller program", body: "Sell our websites under your own brand.", href: "/resellers" },
 ];
 
