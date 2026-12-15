@@ -27,8 +27,8 @@ export const site = {
   booking:
     "https://bookings.cloud.microsoft/bookwithme/user/21f9907ca7d748a58751b2c532935adf@virostl.com/meetingtype/dExR6yiSoU6iVCEgGlPv-Q2?anonymous&ismsaljsauthenabled",
   // The manual's revision stamp. Bumped by hand when the content changes.
-  revision: "2026.11",
-  updated: "2026-11-11",
+  revision: "2026.12",
+  updated: "2026-12-15",
 } as const;
 
 export type ChapterColor = "blue" | "green" | "yellow" | "purple";

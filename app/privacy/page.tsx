@@ -39,7 +39,8 @@ export default function PrivacyPage() {
               <p>
                 When you send the project form we receive your name, email address and message, plus anything optional you add:
                 business name, phone number, current website, the services you are interested in and a budget range. If you
-                email or call us, we receive what you choose to share.
+                email or call us, we receive what you choose to share. If you book a call through our booking page, we receive
+                the name, email address and details you enter there, and we record the call so we keep accurate notes.
               </p>
               <h3>Information collected automatically</h3>
               <p>
@@ -84,6 +85,7 @@ export default function PrivacyPage() {
               <ul>
                 <li>Website hosting, delivery and privacy-friendly visit counts.</li>
                 <li>Email delivery for form submissions, and our email inbox provider.</li>
+                <li>Meeting booking, video calls and call recording, for calls you book with us.</li>
               </ul>
               <p>
                 We do not sell personal information, and we do not share it for cross-context behavioral advertising. We may
