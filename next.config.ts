@@ -1,23 +1,26 @@
 import type { NextConfig } from "next";
 
 const isProd = process.env.NODE_ENV === "production";
+// The Vercel toolbar runs on preview deployments only. Production names no outside host.
+const preview = process.env.VERCEL_ENV === "preview";
 
-// Static pages cannot carry per-request nonces, so inline scripts stay allowed.
-// Everything else is locked to this origin. vercel.live covers the preview
-// toolbar on Vercel preview deployments.
+// Inline scripts stay allowed because static pages can't carry a nonce and Next.js rewrites them every build.
+// Inline handler attributes stay blocked since no page uses one. inlineCss puts every stylesheet inline.
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' https://vercel.live${isProd ? "" : " 'unsafe-eval'"}`,
+  `script-src 'self' 'unsafe-inline'${preview ? " https://vercel.live" : ""}${isProd ? "" : " 'unsafe-eval'"}`,
+  "script-src-attr 'none'",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://vercel.live https://vercel.com",
-  "font-src 'self' data: https://vercel.live",
-  "connect-src 'self' https://vercel.live wss://ws-us3.pusher.com",
-  "frame-src https://vercel.live",
+  `img-src 'self' data: blob:${preview ? " https://vercel.live https://vercel.com" : ""}`,
+  `font-src 'self'${preview ? " https://vercel.live" : ""}`,
+  `connect-src 'self'${preview ? " https://vercel.live wss://ws-us3.pusher.com" : ""}`,
+  `frame-src ${preview ? "https://vercel.live" : "'none'"}`,
   "frame-ancestors 'none'",
-  "base-uri 'self'",
+  "base-uri 'none'",
   "form-action 'self'",
   "object-src 'none'",
   "worker-src 'self' blob:",
+  "manifest-src 'self'",
   isProd ? "upgrade-insecure-requests" : "",
 ]
   .filter(Boolean)
