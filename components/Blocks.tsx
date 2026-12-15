@@ -150,7 +150,7 @@ export function Faq({ items, id }: { items: { q: string; a: string }[]; id?: str
 export function DemoLine({ className }: { className?: string }) {
   return (
     <p className={className}>
-      Call us today for a <strong>free demo</strong>, or <Link href="/contact?demo">request one online</Link>.
+      Call us today for a <strong>free demo</strong>, or <Link href="/contact?demo">message us for one</Link>.
     </p>
   );
 }
@@ -159,7 +159,7 @@ export function DemoLine({ className }: { className?: string }) {
 export function StartOnline({ className }: { className?: string }) {
   return (
     <p className={className}>
-      Prefer to type? <a href={site.estimate}>Start online</a> and see a price range from our plans.
+      Want a price first? <a href={site.estimate}>Start online</a> and see a range from our plans.
     </p>
   );
 }
