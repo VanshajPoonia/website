@@ -23,6 +23,9 @@ export const site = {
   estimate: "https://portal.kreativvantage.com/start",
   // The reseller application in the portal.
   apply: "https://portal.kreativvantage.com/register",
+  // The 30 minute consultation in Microsoft Bookings. These calls are recorded, so the link always carries a note.
+  booking:
+    "https://bookings.cloud.microsoft/bookwithme/user/21f9907ca7d748a58751b2c532935adf@virostl.com/meetingtype/dExR6yiSoU6iVCEgGlPv-Q2?anonymous&ismsaljsauthenabled",
   // The manual's revision stamp. Bumped by hand when the content changes.
   revision: "2026.11",
   updated: "2026-11-11",

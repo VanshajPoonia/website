@@ -1,4 +1,4 @@
-import { StartOnline } from "@/components/Blocks";
+import { BookCall, StartOnline } from "@/components/Blocks";
 import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
 import PageHead from "@/components/PageHead";
@@ -24,6 +24,7 @@ export default function ContactPage() {
           the form.
         </p>
         <StartOnline className="pagehead__demo" />
+        <BookCall className="pagehead__demo" />
       </PageHead>
       <section className="band">
         <div className="frame contact">

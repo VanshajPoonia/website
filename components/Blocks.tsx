@@ -164,6 +164,19 @@ export function StartOnline({ className }: { className?: string }) {
   );
 }
 
+/** The 30 minute call booking. The recording note stays beside the link (Illinois needs every party's consent). */
+export function BookCall({ className }: { className?: string }) {
+  return (
+    <p className={className}>
+      Rather talk it through?{" "}
+      <a href={site.booking} target="_blank" rel="noopener noreferrer">
+        Book a 30 minute call<span className="sr-only"> (opens in a new tab)</span>
+      </a>
+      . We record the call for our notes.
+    </p>
+  );
+}
+
 /** An action replaces Start a project and the demo line. */
 export function CtaPanel({
   title = "Tell us what eats your week.",
@@ -200,6 +213,7 @@ export function CtaPanel({
             <>
               <DemoLine className="cta__demo" />
               <StartOnline className="cta__demo" />
+              <BookCall className="cta__demo" />
             </>
           )}
         </div>
