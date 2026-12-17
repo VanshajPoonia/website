@@ -95,7 +95,7 @@ export const work: WorkItem[] = [
     location: "Imperial, MO",
     area: "jefferson-county",
     year: "2025",
-    url: "https://goatlasgo.us",
+    url: "https://www.goatlasgo.us",
     urlLabel: "goatlasgo.us",
     status: "Live",
     services: [1, 2],
