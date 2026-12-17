@@ -16,6 +16,10 @@ export const metadata = pageMetadata({
 
 const pricingFaq = [
   {
+    q: "Do you publish your prices?",
+    a: `Yes. Landing pages start at ${builds[0].from}, business websites at ${builds[1].from}, online stores at ${builds[2].from} and portals at ${builds[3].from}. Automations start at ${automation[0].from} and care plans at ${carePlans[0].price} a month. Your fixed-scope proposal sets the exact price before any work starts.`,
+  },
+  {
     q: "Why 'from' prices?",
     a: "Every business is different. The starting price covers the plan as listed. Your proposal prices the exact scope, and that number does not change unless the scope does.",
   },

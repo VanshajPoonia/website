@@ -1,5 +1,5 @@
-import { builds, startingAt } from "./pricing";
-import type { ChapterColor } from "./site";
+import { automation, builds, carePlans, startingAt } from "./pricing";
+import { site, type ChapterColor } from "./site";
 
 const portal = builds[3];
 
@@ -63,12 +63,20 @@ export const services: Service[] = [
     hoursBack: 10,
     faq: [
       {
-        q: "Which tools can you connect?",
-        a: "Anything with an API or a reliable export: CRMs like HubSpot, point of sale like Toast, email, calendars, spreadsheets, Canva, Supabase and more. If a tool has no API, we tell you up front. Then we build a custom one and finish the automation anyway.",
+        q: "Do you set up AI automation for small businesses in St. Louis?",
+        a: `Yes. KreativVantage is based in St. Louis, Missouri, and automates work for small businesses here, across the Midwest and anywhere in the US. We meet in person anywhere in ${site.inPerson}, or on a video call. A single workflow starts at ${automation[0].from}.`,
       },
       {
-        q: "Is AI going to send things to my customers without me?",
-        a: "Only if you want it to. Our default is that AI drafts and a person approves anything customer-facing.",
+        q: "Can AI draft replies to customer emails that I approve first?",
+        a: "Yes. By default AI drafts the reply and a person approves anything that goes to a customer. It can also sort enquiries, summarise calls and pull details from documents. Every run is logged, so you can see what it did.",
+      },
+      {
+        q: "Can quote requests go straight to my phone instead of an inbox?",
+        a: "Yes. Each form request goes to your email, your phone and your CRM at the same time, tagged with where it came from. ATLAS General Contracting gets an email and a text for every quote request, and every request is saved.",
+      },
+      {
+        q: "Which tools can you connect?",
+        a: "Anything with an API or a reliable export: CRMs like HubSpot, point of sale like Toast, email, calendars, spreadsheets, Canva, Supabase and more. If a tool has no API, we tell you up front. Then we build a custom one and finish the automation anyway.",
       },
       {
         q: "What happens when an automation fails?",
@@ -226,12 +234,16 @@ export const services: Service[] = [
     hoursBack: 2,
     faq: [
       {
+        q: "Do you offer monthly website care plans in St. Louis?",
+        a: `Yes. KreativVantage is based in St. Louis, Missouri. Care plans cost ${carePlans[0].price}, ${carePlans[1].price} or ${carePlans[2].price} a month, with 1, 4 or 10 hours of changes each month. Every plan covers hosting, SSL, uptime monitoring, security updates and backups. Plans are monthly and you can cancel any time.`,
+      },
+      {
         q: "Do I have to be on a care plan?",
         a: "No. You own the code and can host it anywhere. A care plan is there if you want someone to look after it.",
       },
       {
-        q: "Can you set up AI for my business and teach me to use it?",
-        a: "Yes. We set up AI tools that fit your business, then teach you and your team to use them. You don't need a tech background. We explain each step in plain words and go at the pace that suits you.",
+        q: "Can you set up AI tools for my business and train my staff?",
+        a: "Yes. We set up AI tools that fit your business, such as replies drafted for a person to approve, then teach you and your team to use them. You don't need a tech background. We explain each step in plain words and go at the pace that suits you.",
       },
       {
         q: "What does AI development training cover?",

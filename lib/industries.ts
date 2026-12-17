@@ -58,12 +58,16 @@ export const industries: Industry[] = [
     work: ["atlas-general-contracting", "healthy-mechanical"],
     faq: [
       {
+        q: "Do you build simple contractor websites with service-area pages and a quote form?",
+        a: "Yes. Our business websites include a page for each service and each town you cover, structured data, and forms wired to your email, phone or CRM. If you are just starting out, a landing page gives you one focused page with a form that emails and texts you.",
+      },
+      {
         q: "Do I need a page for every town?",
         a: "Only for the towns you really work in. Each page should say something true about your work there, like jobs you have done nearby. Thin copies of the same page with the town swapped don't help.",
       },
       {
-        q: "Can quote requests come to my phone?",
-        a: "Yes. ATLAS gets an email and a text for each request, and every request is saved. We can also send them to your CRM.",
+        q: "Can a roofing or HVAC website send every quote request to my phone?",
+        a: "Yes. ATLAS General Contracting, a roofer in Imperial, gets an email and a text for each quote request, and every request is saved. We can also send them to your CRM.",
       },
       {
         q: "How much does a contractor website cost?",
@@ -122,6 +126,10 @@ export const industries: Industry[] = [
       {
         q: "Can you move my products from my current store?",
         a: "Yes. For VIRO we migrated more than 13,000 cabinet products from the old store. We check the new catalog against the old one before launch.",
+      },
+      {
+        q: "Can you connect my online store and point of sale to my CRM?",
+        a: "Yes. We keep point of sale, CRM, accounting, booking and email tools in step, with checks before anything is overwritten. On the VIRO store, every new customer goes to the CRM without anyone re-typing it.",
       },
       {
         q: "How much does an online store cost?",
