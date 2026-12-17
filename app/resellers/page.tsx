@@ -6,7 +6,7 @@ import { faqLd, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Reseller program: sell websites under your own brand",
+  title: "Website reseller program under your own brand",
   description:
     "Sell websites under your own brand. KreativVantage builds the sites. You sell them, keep the client and send the invoice. Your clients see your name and logo.",
   path: "/resellers",

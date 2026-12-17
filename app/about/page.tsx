@@ -6,7 +6,7 @@ import { process } from "@/lib/faq";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "About: a website and automation agency for small businesses",
+  title: "About: a St. Louis web and automation agency",
   description:
     "KreativVantage is a website and automation development agency focused on AI and saving time. We build, document and hand over, so you stay in control.",
   path: "/about",

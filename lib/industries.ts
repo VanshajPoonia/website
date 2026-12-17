@@ -70,7 +70,7 @@ export const industries: Industry[] = [
         a: `Landing pages start at ${landing.from} and business websites with service and service-area pages at ${website.from}. You get a fixed-scope proposal with the price before work starts.`,
       },
     ],
-    metaTitle: "Websites for contractors and home services in St. Louis",
+    metaTitle: "Contractor and HVAC websites in St. Louis",
     metaDescription: `Contractor websites for roofers, HVAC and home services in St. Louis: service and town pages, quote forms that text you, and project galleries. From ${website.from}.`,
   },
   {
@@ -128,8 +128,8 @@ export const industries: Industry[] = [
         a: `Online stores start at ${store.from}. Stores with dealer accounts and pricing tiers fall under portals and custom platforms, from ${portal.from}. Your proposal says which one fits.`,
       },
     ],
-    metaTitle: "Online stores for retail and wholesale in St. Louis",
-    metaDescription: `Online stores with dealer accounts, tiered pricing and online payments, plus sites for shops and showrooms. Built for St. Louis businesses like VIRO. From ${store.from}.`,
+    metaTitle: "Retail and wholesale online stores, St. Louis",
+    metaDescription: `Online stores with dealer accounts, tiered pricing and online payments, plus sites for shops and showrooms in St. Louis, like VIRO. From ${store.from}.`,
   },
   {
     slug: "restaurants",
@@ -179,9 +179,9 @@ export const industries: Industry[] = [
         a: `A single workflow starts at ${automation[0].from}. An automation package, where we map your week and automate up to four workflows, starts at ${automation[1].from}.`,
       },
     ],
-    metaTitle: "Restaurant automation in St. Louis: POS to CRM sync",
+    metaTitle: "Restaurant POS to CRM automation, St. Louis",
     metaDescription:
-      "Guest data from Toast and other point of sale systems synced into HubSpot or your CRM, with safety checks and run logs. Restaurant automation from a St. Louis company.",
+      "Guest data from Toast and other point of sale systems synced into HubSpot or your CRM, with safety checks and run logs. From a St. Louis company.",
   },
   {
     slug: "fitness",
@@ -230,7 +230,7 @@ export const industries: Industry[] = [
         a: `Yes, for the pages you change often. Business websites include an editor for them, and we walk you through it at launch. Care plans cover the rest from ${carePlans[0].price} a month.`,
       },
     ],
-    metaTitle: "Websites for personal trainers and fitness studios in St. Louis",
+    metaTitle: "Fitness studio and trainer websites, St. Louis",
     metaDescription: `Websites for personal trainers, studios and gyms in St. Louis, with online booking, programs and testimonials. Built for studios like Charla Wewers. From ${landing.from}.`,
   },
   {
@@ -284,8 +284,8 @@ export const industries: Industry[] = [
         a: `Portals and custom platforms start at ${portal.from}. You get a fixed-scope proposal with the price before work starts.`,
       },
     ],
-    metaTitle: "Member portals and websites for clubs in St. Louis",
-    metaDescription: `Websites and member portals for private clubs and member groups in St. Louis: applications, bookings, events, messages, a directory and a staff admin. From ${portal.from}.`,
+    metaTitle: "Club member portals and websites, St. Louis",
+    metaDescription: `Websites and member portals for private clubs and member groups in St. Louis: applications, bookings, events, messages and a staff admin. From ${portal.from}.`,
   },
 ];
 

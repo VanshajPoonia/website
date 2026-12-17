@@ -8,9 +8,9 @@ import { faqLd, pageMetadata } from "@/lib/seo";
 import { absoluteUrl, site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Pricing: websites from $599, care plans from $99 a month",
+  title: "Web design pricing: websites from $599",
   description:
-    "Plans and starting prices for small business websites, online stores, portals, automation, monthly care plans and AI development training. Fixed-scope proposals, no surprises.",
+    "Starting prices for websites, online stores, portals, automation, care plans and AI training. Every project gets a fixed-scope proposal before work starts.",
   path: "/pricing",
 });
 

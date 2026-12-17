@@ -6,9 +6,9 @@ import { industries } from "@/lib/industries";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Industries: contractors, retail, restaurants, fitness and clubs",
+  title: "Websites and automation by industry",
   description:
-    "Websites, online stores and automation for contractors, retail and wholesale, restaurants, fitness studios and member clubs. Each backed by real work in St. Louis.",
+    "Websites, online stores and automation for contractors, retail and wholesale, restaurants, fitness studios and member clubs, backed by real St. Louis work.",
   path: "/industries",
 });
 

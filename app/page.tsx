@@ -15,7 +15,7 @@ import { namedWork, work } from "@/lib/work";
 
 export const metadata = pageMetadata({
   title: `${site.name} | AI automation and web design in St. Louis`,
-  description: site.description,
+  description: "AI automations, websites and online stores for small businesses in St. Louis, the Midwest and the US. Leads, orders and bookings land where they need to go.",
   path: "/",
   absoluteTitle: true,
 });

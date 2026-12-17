@@ -75,9 +75,9 @@ export const services: Service[] = [
         a: "It stops, logs why, and alerts a person. We design the steps so a failure never half-writes your data.",
       },
     ],
-    metaTitle: "Business automation and AI integration for small businesses",
+    metaTitle: "AI automation for Midwest small businesses",
     metaDescription:
-      "Automate lead routing, CRM and point-of-sale sync, AI drafting and content pipelines with n8n, Zapier or custom code. Logged, reviewed and built to save time.",
+      "AI automation for small businesses in St. Louis and the Midwest: lead routing, CRM and point of sale sync, and AI drafted replies a person approves. From $399.",
   },
   {
     slug: "websites",
@@ -124,7 +124,7 @@ export const services: Service[] = [
         a: "Yes. We can set up an editor for the parts you change often, and we train you on it. Or you can send changes to us on a care plan.",
       },
     ],
-    metaTitle: "Website design and development for small businesses",
+    metaTitle: "Website design for Midwest small businesses",
     metaDescription:
       "Custom websites for small businesses with technical SEO, phone-first design and forms wired to your inbox, phone or CRM. Landing pages from $599.",
   },
@@ -185,7 +185,7 @@ export const services: Service[] = [
         a: "You do, once the project is paid. It comes with documentation so you can keep working with us, hire another developer, or use AI coding tools.",
       },
     ],
-    metaTitle: "E-commerce, dealer ordering and member portal development",
+    metaTitle: "Online stores, dealer and member portals",
     metaDescription:
       "Custom online stores from $2,499 and dealer, wholesale and member portals from $3,800, with admin dashboards and payments through Stripe or Authorize.Net.",
   },
@@ -238,9 +238,9 @@ export const services: Service[] = [
         a: "How to give an AI coding agent the right project context, how to use source control safely, how to review AI-made changes, and how to test and deploy them.",
       },
     ],
-    metaTitle: "Website care plans, hosting and AI development training",
+    metaTitle: "Website care plans and AI training, St. Louis",
     metaDescription:
-      "Website care plans from $99 a month, AI setup and training for business owners and their teams, and AI development training from $299 a session.",
+      "Website care plans in St. Louis from $99 a month, AI setup and training for owners and their teams, and AI development training from $299 a session.",
   },
 ];
 

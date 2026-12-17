@@ -5,9 +5,9 @@ import { pageMetadata } from "@/lib/seo";
 import { namedWork, work } from "@/lib/work";
 
 export const metadata = pageMetadata({
-  title: "Work: websites, stores, portals and automations",
+  title: "Our work: websites, stores and automations",
   description:
-    "Client work by KreativVantage: VIRO Design & Finishes, Adventure Unknown, ATLAS General Contracting, Healthy Mechanical Services, Charla Wewers Personal Training and Oddball Ink.",
+    "Client work by KreativVantage: VIRO Design & Finishes, Adventure Unknown, ATLAS General Contracting, Healthy Mechanical, Charla Wewers and Oddball Ink.",
   path: "/work",
 });
 

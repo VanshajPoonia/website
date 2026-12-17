@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Areas we serve around St. Louis",
   description:
-    "Websites and automation for St. Louis, Fenton, Jefferson County, South County, West County, the Metro East and central and southern Illinois. Serving the Midwest from St. Louis.",
+    "Websites and automation for St. Louis, Fenton, Jefferson County, South County, West County, the Metro East and central and southern Illinois.",
   path: "/areas",
 });
 

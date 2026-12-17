@@ -155,7 +155,7 @@ export const areas: Area[] = [
       costFaq,
     ],
     metaTitle: "Web design and automation in Fenton, MO",
-    metaDescription: `Websites and automation for Fenton, MO businesses. Phone-first sites, service-area pages and quote forms that reach you fast. Based in St. Louis. Websites from ${website.from}.`,
+    metaDescription: `Websites and automation for Fenton, MO businesses. Phone-first sites, service-area pages and quote forms that reach you fast. Websites from ${website.from}.`,
     served: [{ name: "Fenton", type: "City" }],
   },
   {
@@ -217,7 +217,7 @@ export const areas: Area[] = [
       costFaq,
     ],
     metaTitle: "Web design and automation in Jefferson County, MO",
-    metaDescription: `Websites and automation for businesses in Arnold, Imperial, Festus, Hillsboro and the rest of Jefferson County, MO. Clients in Imperial and Arnold. Websites from ${website.from}.`,
+    metaDescription: `Websites and automation for Arnold, Imperial, Festus, Hillsboro and the rest of Jefferson County, MO. Clients in Imperial and Arnold. Websites from ${website.from}.`,
     served: [
       { name: "Jefferson County", type: "AdministrativeArea" },
       { name: "Arnold", type: "City" },
@@ -270,7 +270,7 @@ export const areas: Area[] = [
       },
       costFaq,
     ],
-    metaTitle: "Web design and automation in South St. Louis County",
+    metaTitle: "Web design in South St. Louis County",
     metaDescription: `Websites and automation for South County businesses in Oakville, Mehlville, Affton, Crestwood and Sunset Hills. Based in St. Louis. Websites from ${website.from}.`,
     served: [
       { name: "Oakville", type: "City" },
@@ -326,7 +326,7 @@ export const areas: Area[] = [
         a: "Yes. Once the project is paid, the custom code is yours, with documentation. You can stay with us, hire another developer or use AI coding tools.",
       },
     ],
-    metaTitle: "Web design and automation in West St. Louis County",
+    metaTitle: "Web design in West St. Louis County",
     metaDescription:
       "Websites, online stores and automation for West County businesses in Chesterfield, Ballwin, Manchester, Des Peres and Wildwood. Based in St. Louis.",
     served: [
@@ -401,7 +401,7 @@ export const areas: Area[] = [
       costFaq,
     ],
     metaTitle: "Web design and automation in the Metro East, IL",
-    metaDescription: `Websites and automation for Metro East businesses in Belleville, O'Fallon, Edwardsville, Collinsville and Alton, IL. In person or by video. Websites from ${website.from}.`,
+    metaDescription: `Websites and automation for Metro East businesses in Belleville, O'Fallon, Edwardsville and Collinsville, IL. In person or by video. Websites from ${website.from}.`,
     served: [
       { name: "Madison County", type: "AdministrativeArea" },
       { name: "St. Clair County", type: "AdministrativeArea" },
@@ -468,7 +468,7 @@ export const areas: Area[] = [
         a: `Often, yes. A landing page from ${landing.from} gives you one strong page with a form that emails and texts you. A business website from ${website.from} adds a page for each service and each town you serve.`,
       },
     ],
-    metaTitle: "Web design and automation in central and southern Illinois",
+    metaTitle: "Web design in central and southern Illinois",
     metaDescription: `Websites and automation for businesses in Springfield, Mount Vernon, Centralia, Effingham and Carbondale, IL, within about 100 miles of St. Louis. From ${landing.from}.`,
     served: [
       { name: "Springfield", type: "City" },

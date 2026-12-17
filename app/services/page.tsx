@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 import { services } from "@/lib/services";
 
 export const metadata = pageMetadata({
-  title: "Services: websites, online stores, automation and AI",
+  title: "Web design, online stores and AI automation",
   description:
     "Four services for small businesses: websites, online stores and portals, automation and AI, and care and training. Every build is documented and yours to keep.",
   path: "/services",
