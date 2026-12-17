@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { areas } from "./areas";
+import { builds, carePlans } from "./pricing";
 import { absoluteUrl, site } from "./site";
 import { services, type Service } from "./services";
 import type { WorkItem } from "./work";
@@ -41,6 +42,7 @@ export function pageMetadata({ title, description, path, absoluteTitle, noindex,
 }
 
 const orgId = `${site.url}/#organization`;
+const serviceId = (slug: string) => `${absoluteUrl(`/services/${slug}`)}#service`;
 
 export function organizationLd() {
   return {
@@ -61,9 +63,11 @@ export function organizationLd() {
         },
         url: site.url,
         logo: absoluteUrl("/icon.svg"),
+        image: absoluteUrl("/opengraph-image"),
         description: site.description,
         telephone: site.phone.e164,
         email: site.email,
+        priceRange: `Websites from ${builds[0].from}, care plans from ${carePlans[0].price} a month`,
         hasMap: site.googleMaps,
         sameAs: [site.googleMaps],
         areaServed: [
@@ -95,7 +99,7 @@ export function organizationLd() {
         ],
         makesOffer: services.map((s) => ({
           "@type": "Offer",
-          itemOffered: { "@type": "Service", name: s.title, url: absoluteUrl(`/services/${s.slug}`) },
+          itemOffered: { "@type": "Service", "@id": serviceId(s.slug), name: s.title, url: absoluteUrl(`/services/${s.slug}`) },
         })),
       },
       {
@@ -103,6 +107,7 @@ export function organizationLd() {
         "@id": `${site.url}/#website`,
         url: site.url,
         name: site.name,
+        alternateName: site.alternateName,
         inLanguage: "en-US",
         publisher: { "@id": orgId },
       },
@@ -127,6 +132,7 @@ export function serviceLd(s: Service) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": serviceId(s.slug),
     name: s.title,
     serviceType: s.title,
     description: s.metaDescription,
