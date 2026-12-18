@@ -59,6 +59,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <JsonLd data={organizationLd()} />
         <Analytics />
+        {/* Garett's Feedback button, shown only on a device opened from his dashboard. Visitors see nothing */}
+        <script src="https://portal.kreativvantage.com/api/site/script" data-build="bld_FMVOpEPgyc" defer />
       </body>
     </html>
   );
